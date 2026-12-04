@@ -1,77 +1,77 @@
-# Reels de prueba 04/12/2026 · tema: clientas que reservan y no vienen
+# Reels de prueba 04/12/2026 (REHECHOS) · tema: clientas que reservan y no vienen
 
-Mismo vídeo base (visual de P08, voz de Sara, ~13 s, CTA «Comenta AUDITORÍA» desde el primer tercio). Cambia solo el gancho (estilo A, limpio).
-En Instagram se publican como reels de prueba (trial). En TikTok los sube Modesto a mano, una sola vez cada uno, a la misma hora.
+5 vídeos distintos de verdad: cada uno con su gancho, fondo, efectos, música y estructura. Misma CTA «Comenta AUDITORÍA».
+En Instagram se publican como reels de prueba (trial). En TikTok los sube Modesto a mano, UNA sola vez cada uno, a la misma hora.
+Los antiguos reel-g1 … reel-g5 quedan descartados (Modesto: «primera imagen quieta y sin letras, mismo contenido en los 5»).
 
-| Hora | Reel | Gancho (tipo) |
-|---|---|---|
-| 13:00 | reel-g3.mp4 | «Si tienes clínica y te plantan, mira esto» (para quién) |
-| 15:00 | reel-g5.mp4 | «Una clienta que no viene, una hora perdida» (número) |
-| 17:00 | reel-g2.mp4 | «No es mala suerte: es tu agenda» (contraria) |
-| 19:00 | reel-g1.mp4 | «¿Cuántas clientas te dejan plantada al mes?» (pregunta) |
-| 21:00 | reel-g4.mp4 | «Lo que hacen las clínicas con agenda llena» (secreto) |
+| Hora | Archivo | Gancho (tipo) | Fondo | Desarrollo | Estilo trial-reels |
+|---|---|---|---|---|---|
+| 13:00 | reel-v2.mp4 | «Que no vengan no es mala suerte» (contraria) | pantalla partida SIN/CON Aura | contraste antes/después | B ritmo alto |
+| 15:00 | reel-v4.mp4 | «3 botones que salvan tu agenda» (número) | demo real a pantalla completa | demo real paso a paso | D blanco y negro |
+| 17:00 | reel-v1.mp4 | «¿Cuántas clientas te plantan al mes?» (pregunta) | tipográfico rojo de marca | lista 1-2-3 con contador | A limpio |
+| 19:00 | reel-v5.mp4 | «El truco de las agendas siempre llenas» (secreto) | agenda de papel | regla en bucle | E tutorial |
+| 21:00 | reel-v3.mp4 | «Si tienes clínica, esto te ha pasado» (para quién) | cabina de estética ilustrada | POV / historia de la dueña | C espejo cálido |
 
-## G1 · pregunta
+## V1 · pregunta
 Instagram:
-¿Cuántas clientas te dejan plantada al mes? 🙃
-Viernes de diciembre, cabina lista… y no viene. Ni avisa.
-Con Aura, de VANTYX, ese hueco pasa a la lista de espera al momento, por WhatsApp. Tú no llamas a nadie.
-👇 ¿Tienes una clínica? Comenta AUDITORÍA y te enseño cómo se hace.
+¿Cuántas clientas te plantan al mes? 🙃
+Si es más de una, haz estas 3 cosas:
+1️⃣ Recordatorio el día antes, con botones: confirmar, cambiar o cancelar.
+2️⃣ Si cancela, el hueco sale al momento a tu lista de espera.
+3️⃣ Que lo haga Aura, de VANTYX, no tú.
+👇 ¿Tienes una clínica? Comenta AUDITORÍA y te lo enseño.
 Este mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.
-(Chat: demo real · clínica de ejemplo)
 #clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio
 
 TikTok:
-¿Cuántas clientas te dejan plantada al mes? 🙃 Con Aura el hueco pasa a la lista de espera al momento. Comenta AUDITORÍA 👇 (Demo real, clínica de ejemplo) #clinicadeestetica #esteticista #citas #diciembre
+¿Cuántas clientas te plantan al mes? 🙃 3 cosas para que el hueco no se pierda. Comenta AUDITORÍA 👇 #clinicadeestetica #esteticista #citas #diciembre
 
-## G2 · contraria
+## V2 · contraria
 Instagram:
-No es mala suerte: es tu agenda. 📅
-Si una clienta no viene y nadie se entera hasta las 16:30, la camilla se queda vacía.
-Con Aura, de VANTYX, el hueco pasa a la lista de espera al momento por WhatsApp, y la primera que responde se lo queda.
+Que no vengan no es mala suerte. 📅 Es que nadie ocupa su hueco.
+❌ Sin Aura: camilla vacía y tú llamando a una por una.
+✅ Con Aura, de VANTYX: el hueco sale solo a tu lista de espera por WhatsApp, y la primera que responde se lo queda.
 👇 ¿Tienes una clínica? Comenta AUDITORÍA.
 Este mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.
-(Chat: demo real · clínica de ejemplo)
 #clinicadeestetica #esteticistas #centrodeestetica #agenda #citas #duenadenegocio
 
 TikTok:
-No es mala suerte: es tu agenda 📅 Con Aura el hueco de la que no viene pasa a la lista de espera al momento. Comenta AUDITORÍA 👇 (Demo real, clínica de ejemplo) #clinicadeestetica #esteticista #agenda #citas
+Que no vengan no es mala suerte 📅 Es que nadie ocupa su hueco. Comenta AUDITORÍA 👇 #clinicadeestetica #esteticista #agenda #citas
 
-## G3 · para quién
+## V3 · para quién
 Instagram:
-Si tienes clínica y te plantan, mira esto 👀
-Cabina lista, producto preparado… y la de las 16:30 no aparece.
-Con Aura, de VANTYX, ese hueco sale al momento a tu lista de espera por WhatsApp. Sin llamar a nadie.
+Si tienes clínica, esto te ha pasado 👀
+Viernes, 16:30. Cabina lista… y la clienta no aparece. Ni avisa.
+Con Aura, de VANTYX, ese hueco sale al momento a tu lista de espera por WhatsApp. Tú sigues en cabina, sin llamar a nadie.
 👇 Comenta AUDITORÍA y te enseño cómo funciona en tu clínica.
 Este mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.
 (Chat: demo real · clínica de ejemplo)
 #clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio
 
 TikTok:
-Si tienes clínica y te plantan, mira esto 👀 Con Aura el hueco sale al momento a tu lista de espera. Comenta AUDITORÍA 👇 (Demo real, clínica de ejemplo) #clinicadeestetica #esteticista #citas #diciembre
+Si tienes clínica, esto te ha pasado 👀 Con Aura el hueco sale al momento a tu lista de espera. Comenta AUDITORÍA 👇 (Demo real, clínica de ejemplo) #clinicadeestetica #esteticista #citas #diciembre
 
-## G4 · secreto
+## V4 · número
 Instagram:
-Lo que hacen las clínicas con agenda llena 🤫
-No es que no les fallen clientas: es que el hueco no se queda vacío.
-Con Aura, de VANTYX, si alguien no viene o cancela, el hueco pasa a la lista de espera al momento por WhatsApp.
+3 botones que salvan tu agenda ✅🔁❌
+El día antes, tu clienta recibe el recordatorio: confirmar, cambiar o cancelar.
+Si cancela, Aura, de VANTYX, escribe al momento a tu lista de espera. La primera que pulsa «¡Lo quiero!» se queda el hueco.
 👇 ¿Tienes una clínica? Comenta AUDITORÍA.
 Este mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.
 (Chat: demo real · clínica de ejemplo)
-#clinicadeestetica #esteticistas #centrodeestetica #agenda #citas #duenadenegocio
+#clinicadeestetica #esteticistas #centrodeestetica #citas #whatsappbusiness #duenadenegocio
 
 TikTok:
-Lo que hacen las clínicas con agenda llena 🤫 El hueco de la que no viene pasa a la lista de espera al momento. Comenta AUDITORÍA 👇 (Demo real, clínica de ejemplo) #clinicadeestetica #esteticista #agenda #citas
+3 botones que salvan tu agenda ✅🔁❌ Así lo hace Aura por WhatsApp. Comenta AUDITORÍA 👇 (Demo real, clínica de ejemplo) #clinicadeestetica #esteticista #citas #agenda
 
-## G5 · número
+## V5 · secreto
 Instagram:
-Una clienta que no viene, una hora perdida. ⏳
-Y en diciembre, con la agenda a tope, esa hora la quería otra.
-Con Aura, de VANTYX, el hueco pasa a la lista de espera al momento por WhatsApp. Tú sigues con lo tuyo.
+El truco de las agendas siempre llenas 🤫
+Una regla de diciembre: si reservas y no vienes, tu hueco pasa a la lista de espera. Al momento.
+Y lo hace Aura, de VANTYX, no tú.
 👇 ¿Tienes una clínica? Comenta AUDITORÍA.
 Este mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.
-(Chat: demo real · clínica de ejemplo)
-#clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio
+#clinicadeestetica #esteticistas #centrodeestetica #diciembre #agenda #duenadenegocio
 
 TikTok:
-Una clienta que no viene, una hora perdida ⏳ Con Aura el hueco pasa a la lista de espera al momento. Comenta AUDITORÍA 👇 (Demo real, clínica de ejemplo) #clinicadeestetica #esteticista #citas #diciembre
+El truco de las agendas siempre llenas 🤫 Regla de diciembre: si no vienes, tu hueco es de la lista de espera. Comenta AUDITORÍA 👇 #clinicadeestetica #esteticista #diciembre #agenda
