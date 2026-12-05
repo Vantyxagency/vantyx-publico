@@ -1,21 +1,21 @@
 {
  "cuenta": "17841435537996992",
- "ok_modesto": "2026-12-05 12:16 en la conversación de Claude",
+ "ok_modesto": "2026-12-05 ~14:05 en la conversación de Claude (versión 3)",
  "plan": [
   {
-   "hora": "13:00",
+   "hora": "al OK",
    "tipo": "story",
    "params": {
     "image_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-05/historia-1.jpg"
    }
   },
   {
-   "hora": "13:00",
+   "hora": "al OK",
    "tipo": "reel",
    "video": "V3",
    "params": {
     "video_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-05/reel-v3.mp4",
-    "caption": "No es que no vengan: es que se olvidan. 📅\nY en diciembre, con tanto lío, más. 3 cosas:\n1️⃣ Un mensaje el día antes.\n2️⃣ Con botones para confirmar, cambiar o cancelar.\n3️⃣ Si cancela, su hueco va a tu lista de espera.\nLo hace Aura, de VANTYX, por WhatsApp.\n👇 ¿Tienes una clínica? Comenta AUDITORÍA.\nEste mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.\n#clinicadeestetica #esteticistas #centrodeestetica #agenda #diciembre #duenadenegocio",
+    "caption": "No es que no vengan: es que se olvidan. 📅\nY en diciembre, con tanto lío, más. 3 cosas:\n1️⃣ Un mensaje el día antes.\n2️⃣ Con botones para confirmar, cambiar o cancelar.\n3️⃣ Si cancela, su hueco va a tu lista de espera.\nLo hace Aura, de VANTYX, por WhatsApp.\n👇 ¿Tienes una clínica? Comenta AUDITORÍA para más información.\nEste mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.\n#clinicadeestetica #esteticistas #centrodeestetica #agenda #diciembre #duenadenegocio",
     "thumb_offset": 500,
     "trial_params": {
      "graduation_strategy": "SS_PERFORMANCE"
@@ -23,12 +23,12 @@
    }
   },
   {
-   "hora": "15:00",
+   "hora": "16:00",
    "tipo": "reel",
    "video": "V5",
    "params": {
     "video_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-05/reel-v5.mp4",
-    "caption": "Si das citas por WhatsApp, mira esto 👀\n«Se me olvidó». «¿Era hoy?». «Me lié».\nRegla de diciembre: el día antes, un mensaje con botones. Confirma, cambia o cancela. Y si cancela, su hueco es para otra.\nY el «se me olvidó»… ya no cuela. 😌\nLo hace Aura, de VANTYX.\n👇 ¿Tienes una clínica? Comenta AUDITORÍA.\nEste mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.\n#clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio",
+    "caption": "Si das citas por WhatsApp, mira esto 👀\n«Se me olvidó». «¿Era hoy?». «Me lié».\nRegla de diciembre: el día antes, un mensaje con botones. Confirma, cambia o cancela. Y si cancela, su hueco es para otra.\nY el «se me olvidó»… ya no cuela. 😌\nLo hace Aura, de VANTYX.\n👇 ¿Tienes una clínica? Comenta AUDITORÍA para más información.\nEste mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.\n#clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio",
     "thumb_offset": 500,
     "trial_params": {
      "graduation_strategy": "SS_PERFORMANCE"
@@ -36,12 +36,12 @@
    }
   },
   {
-   "hora": "17:00",
+   "hora": "18:00",
    "tipo": "reel",
    "video": "V2",
    "params": {
     "video_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-05/reel-v2.mp4",
-    "caption": "¿Cuántas veces has oído «se me olvidó»? 🙈\nSábado, 10:00. Cabina lista. 10:15: «Ay, perdona, se me olvidó».\nCon Aura, de VANTYX, el día antes ya le habría llegado un WhatsApp con 3 botones: confirmar, cambiar o cancelar.\nY si no puede venir, su hueco sale a tu lista de espera.\n👇 ¿Tienes una clínica? Comenta AUDITORÍA.\nEste mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.\n(Mensaje: ejemplo ilustrativo · clínica de ejemplo)\n#clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio",
+    "caption": "¿Cuántas veces has oído «se me olvidó»? 🙈\nSábado, 10:00. Cabina lista. 10:15: «Ay, perdona, se me olvidó».\nCon Aura, de VANTYX, el día antes ya le habría llegado un WhatsApp con 3 botones: confirmar, cambiar o cancelar.\nY si no puede venir, su hueco sale a tu lista de espera.\n👇 ¿Tienes una clínica? Comenta AUDITORÍA para más información.\nEste mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.\n(Mensaje: ejemplo ilustrativo · clínica de ejemplo)\n#clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio",
     "thumb_offset": 500,
     "trial_params": {
      "graduation_strategy": "SS_PERFORMANCE"
@@ -49,12 +49,12 @@
    }
   },
   {
-   "hora": "19:00",
+   "hora": "20:00",
    "tipo": "reel",
    "video": "V1",
    "params": {
     "video_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-05/reel-v1.mp4",
-    "caption": "24 h antes. 1 mensaje. 3 botones. 📲\nAsí le recuerda Aura, de VANTYX, la cita a tus clientas por WhatsApp:\n✅ Confirmar · 🔁 Cambiar · ❌ Cancelar. Un toque.\nSi pulsa «Cambiar», le ofrece huecos libres de verdad. Y si alguien cancela, avisa a tu lista de espera.\nTú no llamas a nadie.\n👇 ¿Tienes una clínica? Comenta AUDITORÍA y te lo enseño.\nEste mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.\n(Chat: demo real · clínica de ejemplo)\n#clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio",
+    "caption": "24 h antes. 1 mensaje. 3 botones. 📲\nAsí le recuerda Aura, de VANTYX, la cita a tus clientas por WhatsApp:\n✅ Confirmar · 🔁 Cambiar · ❌ Cancelar. Un toque.\nSi pulsa «Cambiar», le ofrece huecos libres de verdad. Y si alguien cancela, avisa a tu lista de espera.\nTú no llamas a nadie.\n👇 ¿Tienes una clínica? Comenta AUDITORÍA para más información.\nEste mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.\n(Chat: demo real · clínica de ejemplo)\n#clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio",
     "thumb_offset": 500,
     "trial_params": {
      "graduation_strategy": "SS_PERFORMANCE"
@@ -69,12 +69,12 @@
    }
   },
   {
-   "hora": "21:00",
+   "hora": "22:00",
    "tipo": "reel",
    "video": "V4",
    "params": {
     "video_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-05/reel-v4.mp4",
-    "caption": "Confirma tus citas sin hacer ni una llamada. 📞❌\nAntes: el viernes, llamando una a una. Y el sábado, igual: «ay, se me olvidó».\nAhora: Aura, de VANTYX, le escribe el día antes con 3 botones. Ella toca uno y tu agenda se actualiza sola.\n👇 ¿Tienes una clínica? Comenta AUDITORÍA.\nEste mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.\n(Mensaje: ejemplo ilustrativo · clínica de ejemplo)\n#clinicadeestetica #esteticistas #centrodeestetica #citas #agenda #duenadenegocio",
+    "caption": "Confirma tus citas sin hacer ni una llamada. 📞❌\nAntes: el viernes, llamando una a una. Y el sábado, igual: «ay, se me olvidó».\nAhora: Aura, de VANTYX, le escribe el día antes con 3 botones. Ella toca uno y tu agenda se actualiza sola.\n👇 ¿Tienes una clínica? Comenta AUDITORÍA para más información.\nEste mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.\n(Mensaje: ejemplo ilustrativo · clínica de ejemplo)\n#clinicadeestetica #esteticistas #centrodeestetica #citas #agenda #duenadenegocio",
     "thumb_offset": 500,
     "trial_params": {
      "graduation_strategy": "SS_PERFORMANCE"
@@ -82,6 +82,5 @@
    }
   }
  ],
- "publicado": {},
- "estado": "CANCELADO por Modesto a las 12:20 (no publicar: elementos solapados, falta la voz de Sara). Se rehace."
+ "publicado": {}
 }
