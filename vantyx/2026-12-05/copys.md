@@ -1,7 +1,7 @@
 # Reels de prueba 05/12/2026 · tema: «se me olvidó» (clientas que no vienen porque se les olvida → recordatorio el día antes con botones)
 
 5 vídeos distintos de verdad: cada uno con su gancho, fondo, efectos, música y estructura. Misma CTA «Comenta AUDITORÍA».
-SIN VOZ hoy: ElevenLabs se ha quedado sin créditos (16 de 40.000), así que van con texto en pantalla, música y efectos. La biblioteca del motor no tiene música, así que se reutilizan (cambiadas de vídeo) las 5 pistas propias del 04/12.
+VERSIÓN 2 (rehecha tras el rechazo de Modesto a las 12:20: «las cosas unas encima de otras»): zonas fijas sin solapes, transiciones y control automático de solapes. VOZ: Dora (local, español de España), la voz fija de los reels desde hoy (Modesto), con pausas, énfasis y tono de conversación. Última frase hablada: «Comenta AUDITORÍA para más información». Música: las 5 pistas propias del 04/12, cada una en un vídeo distinto.
 En Instagram se publican como reels de prueba (trial). En TikTok los sube Modesto a mano, UNA sola vez cada uno, a la misma hora.
 
 | Hora | Archivo | Gancho (tipo) | Fondo | Efectos | Música | Desarrollo | Estilo trial-reels |
@@ -19,13 +19,13 @@ Así le recuerda Aura, de VANTYX, la cita a tus clientas por WhatsApp:
 ✅ Confirmar · 🔁 Cambiar · ❌ Cancelar. Un toque.
 Si pulsa «Cambiar», le ofrece huecos libres de verdad. Y si alguien cancela, avisa a tu lista de espera.
 Tú no llamas a nadie.
-👇 ¿Tienes una clínica? Comenta AUDITORÍA y te lo enseño.
+👇 ¿Tienes una clínica? Comenta AUDITORÍA para más información.
 Este mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.
 (Chat: demo real · clínica de ejemplo)
 #clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio
 
 TikTok:
-24 h antes. 1 mensaje. 3 botones 📲 Así recuerda Aura las citas por WhatsApp (demo real · clínica de ejemplo). Comenta AUDITORÍA 👇 #clinicadeestetica #esteticista #citas #diciembre
+24 h antes. 1 mensaje. 3 botones 📲 Así recuerda Aura las citas por WhatsApp (demo real · clínica de ejemplo). Comenta AUDITORÍA para más información 👇 #clinicadeestetica #esteticista #citas #diciembre
 
 ## V2 · pregunta (17:00)
 Instagram:
@@ -33,13 +33,13 @@ Instagram:
 Sábado, 10:00. Cabina lista. 10:15: «Ay, perdona, se me olvidó».
 Con Aura, de VANTYX, el día antes ya le habría llegado un WhatsApp con 3 botones: confirmar, cambiar o cancelar.
 Y si no puede venir, su hueco sale a tu lista de espera.
-👇 ¿Tienes una clínica? Comenta AUDITORÍA.
+👇 ¿Tienes una clínica? Comenta AUDITORÍA para más información.
 Este mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.
 (Mensaje: ejemplo ilustrativo · clínica de ejemplo)
 #clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio
 
 TikTok:
-¿Cuántas veces has oído «se me olvidó»? 🙈 Sábado, 10:15… Comenta AUDITORÍA y te enseño el mensaje que llega el día antes 👇 #clinicadeestetica #esteticista #citas #diciembre
+¿Cuántas veces has oído «se me olvidó»? 🙈 Sábado, 10:15… Comenta AUDITORÍA para más información 👇 #clinicadeestetica #esteticista #citas #diciembre
 
 ## V3 · contraria (13:00)
 Instagram:
@@ -49,25 +49,25 @@ Y en diciembre, con tanto lío, más. 3 cosas:
 2️⃣ Con botones para confirmar, cambiar o cancelar.
 3️⃣ Si cancela, su hueco va a tu lista de espera.
 Lo hace Aura, de VANTYX, por WhatsApp.
-👇 ¿Tienes una clínica? Comenta AUDITORÍA.
+👇 ¿Tienes una clínica? Comenta AUDITORÍA para más información.
 Este mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.
 #clinicadeestetica #esteticistas #centrodeestetica #agenda #diciembre #duenadenegocio
 
 TikTok:
-No es que no vengan: es que se olvidan 📅 3 cosas para diciembre. Comenta AUDITORÍA 👇 #clinicadeestetica #esteticista #agenda #diciembre
+No es que no vengan: es que se olvidan 📅 3 cosas para diciembre. Comenta AUDITORÍA para más información 👇 #clinicadeestetica #esteticista #agenda #diciembre
 
 ## V4 · resultado (21:00)
 Instagram:
 Confirma tus citas sin hacer ni una llamada. 📞❌
 Antes: el viernes, llamando una a una. Y el sábado, igual: «ay, se me olvidó».
 Ahora: Aura, de VANTYX, le escribe el día antes con 3 botones. Ella toca uno y tu agenda se actualiza sola.
-👇 ¿Tienes una clínica? Comenta AUDITORÍA.
+👇 ¿Tienes una clínica? Comenta AUDITORÍA para más información.
 Este mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.
 (Mensaje: ejemplo ilustrativo · clínica de ejemplo)
 #clinicadeestetica #esteticistas #centrodeestetica #citas #agenda #duenadenegocio
 
 TikTok:
-Confirma tus citas sin hacer ni una llamada 📞❌ Antes vs ahora. Comenta AUDITORÍA 👇 #clinicadeestetica #esteticista #citas #agenda
+Confirma tus citas sin hacer ni una llamada 📞❌ Antes vs ahora. Comenta AUDITORÍA para más información 👇 #clinicadeestetica #esteticista #citas #agenda
 
 ## V5 · para quién (15:00)
 Instagram:
@@ -76,12 +76,12 @@ Si das citas por WhatsApp, mira esto 👀
 Regla de diciembre: el día antes, un mensaje con botones. Confirma, cambia o cancela. Y si cancela, su hueco es para otra.
 Y el «se me olvidó»… ya no cuela. 😌
 Lo hace Aura, de VANTYX.
-👇 ¿Tienes una clínica? Comenta AUDITORÍA.
+👇 ¿Tienes una clínica? Comenta AUDITORÍA para más información.
 Este mes solo 3 clínicas fundadoras; las condiciones, en la auditoría.
 #clinicadeestetica #esteticistas #centrodeestetica #citas #diciembre #duenadenegocio
 
 TikTok:
-Si das citas por WhatsApp, mira esto 👀 «Se me olvidó», «¿Era hoy?», «Me lié»… Regla de diciembre. Comenta AUDITORÍA 👇 #clinicadeestetica #esteticista #citas #diciembre
+Si das citas por WhatsApp, mira esto 👀 «Se me olvidó», «¿Era hoy?», «Me lié»… Regla de diciembre. Comenta AUDITORÍA para más información 👇 #clinicadeestetica #esteticista #citas #diciembre
 
 ## Historias
 - 13:00 · historia-1.jpg: «¿Cuántos "se me olvidó" llevas esta semana?» (0 / 1-2 / 3+, responder con el número).
