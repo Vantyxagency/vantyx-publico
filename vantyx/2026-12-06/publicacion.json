@@ -1,0 +1,9 @@
+{
+ "cuenta": "17841435537996992",
+ "ok_modesto": null,
+ "plan": [
+  {"hora": "13:00", "tipo": "story", "params": {"image_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-06/historia-1.jpg"}},
+  {"hora": "20:30", "tipo": "story", "params": {"image_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-06/historia-2.jpg"}}
+ ],
+ "publicado": {}
+}
