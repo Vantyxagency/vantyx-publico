@@ -1,0 +1,38 @@
+{
+ "cuenta": "17841435537996992",
+ "ok_modesto": null,
+ "plan": [
+  {
+   "hora": "13:00",
+   "tipo": "story",
+   "params": {
+    "image_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-10/historia-1.jpg"
+   }
+  },
+  {
+   "hora": "14:00",
+   "tipo": "carousel",
+   "params": {
+    "image_urls": [
+     "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-10/carrusel-1.jpg",
+     "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-10/carrusel-2.jpg",
+     "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-10/carrusel-3.jpg",
+     "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-10/carrusel-4.jpg",
+     "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-10/carrusel-5.jpg",
+     "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-10/carrusel-6.jpg",
+     "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-10/carrusel-7.jpg",
+     "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-10/carrusel-8.jpg"
+    ],
+    "caption": "«Se me olvidó.» 🙈 El mensaje que lo evita, listo para copiar (imagen 6) 🔖\n\nTu clienta reservó hace dos semanas. Entre el trabajo y los niños, se le ha ido. No es mala gente: es que nadie se lo recordó.\n\nEl recordatorio que funciona lleva 4 cosas:\n1️⃣ Va el día antes, no el mismo día.\n2️⃣ Su nombre, el tratamiento, el día y la hora.\n3️⃣ Una respuesta de un toque: confirmar, cambiar o cancelar.\n4️⃣ Qué pasa si no puede venir: que avise, porque su hueco es para otra.\n\nGuárdalo y mándalo esta semana. ¿Y si no quieres mandarlo tú, a todas, cada día? Lo hace Aura, de VANTYX: recordatorio con botones, lista de espera que rellena el hueco, WhatsApp que contesta y da la cita, y agenda, fichas y stock en un solo sitio.\n\n👇 ¿Tienes una clínica? Comenta AUDITORÍA para más información.\n\n(Capturas: demo real · clínica de ejemplo. Portada y mensaje de la imagen 3: ejemplo ilustrativo.)\n\n#clinicadeestetica #esteticistas #centrodeestetica #citas #recordatorio #duenadenegocio #whatsappbusiness #diciembre"
+   }
+  },
+  {
+   "hora": "20:30",
+   "tipo": "story",
+   "params": {
+    "image_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-10/historia-2.jpg"
+   }
+  }
+ ],
+ "publicado": {}
+}
