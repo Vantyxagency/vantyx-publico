@@ -1,9 +1,21 @@
 {
  "cuenta": "17841435537996992",
- "ok_modesto": null,
+ "ok_modesto": "2026-12-11T10:55:00+01:00",
  "plan": [
-  {"hora": "13:00", "tipo": "story", "params": {"image_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-11/historia-1.jpg"}},
-  {"hora": "20:30", "tipo": "story", "params": {"image_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-11/historia-2.jpg"}}
+  {
+   "hora": "13:00",
+   "tipo": "story",
+   "params": {
+    "image_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-11/historia-1.jpg"
+   }
+  },
+  {
+   "hora": "20:30",
+   "tipo": "story",
+   "params": {
+    "image_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-11/historia-2.jpg"
+   }
+  }
  ],
  "publicado": {}
 }
