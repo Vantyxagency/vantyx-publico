@@ -18,16 +18,20 @@
   }
  ],
  "publicado": {
-  "reel-a-v4-g1 (A · gancho 1)": "18153446167559724",
-  "reel-a-v4-g2 (A · gancho 2)": "18083218403416361",
-  "reel-a-v4-g3 (A · gancho 3)": "18290828089293046",
-  "reel-a-v4-g5 (A · gancho 5)": "17987722125129283"
+  "reel-a-v5-g1 (A · gancho 1)": "18101828390559301",
+  "reel-a-v5-g2 (A · gancho 2)": "18139350038495357",
+  "reel-a-v5-g3 (A · gancho 3)": "18090159371330262",
+  "reel-a-v5-g5 (A · gancho 5)": "18124920340975915"
  },
- "nota": "v3 se borró a mano (lo de arriba quedaba bajo la hora y los botones del móvil) y se subió v4 con zonas seguras. reel-a.mp4 (v2) y reel-a-v3-* NO se vuelven a publicar.",
+ "nota": "v3 y v4 borrados a mano por Modesto. Publicados v5 (centrado + botón de CTA). Ninguna versión anterior (reel-a.mp4, v3, v4) se vuelve a publicar. El g5 falló una vez en Instagram (ERROR al procesar) y se publicó al segundo intento tras comprobar que no estaba.",
  "borrado_por_modesto": {
   "reel-a-v3-g1 (A · gancho 1)": "17868374916693191",
   "reel-a-v3-g2 (A · gancho 2)": "18123890738009164",
   "reel-a-v3-g3 (A · gancho 3)": "17958583437036517",
-  "reel-a-v3-g5 (A · gancho 5)": "18383622250243180"
+  "reel-a-v3-g5 (A · gancho 5)": "18383622250243180",
+  "reel-a-v4-g1 (A · gancho 1) [v4]": "18153446167559724",
+  "reel-a-v4-g2 (A · gancho 2) [v4]": "18083218403416361",
+  "reel-a-v4-g3 (A · gancho 3) [v4]": "18290828089293046",
+  "reel-a-v4-g5 (A · gancho 5) [v4]": "17987722125129283"
  }
 }
