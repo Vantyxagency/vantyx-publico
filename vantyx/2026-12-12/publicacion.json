@@ -1,0 +1,10 @@
+{
+ "cuenta": "17841435537996992",
+ "ok_modesto": null,
+ "plan": [
+  {"hora": "13:00", "tipo": "story", "params": {"image_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-12/historia-1.jpg"}},
+  {"hora": "14:00", "tipo": "reel", "cola": "2026-12-09_vantyx-A · gancho 1", "params": {"video_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-12/reel-a.mp4", "thumb_offset": 1500, "trial_params": {"graduation_strategy": "SS_PERFORMANCE"}}},
+  {"hora": "20:30", "tipo": "story", "params": {"image_url": "https://vantyxagency.github.io/vantyx-publico/vantyx/2026-12-12/historia-2.jpg"}}
+ ],
+ "publicado": {}
+}
