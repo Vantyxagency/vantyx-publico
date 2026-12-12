@@ -18,10 +18,16 @@
   }
  ],
  "publicado": {
+  "reel-a-v4-g1 (A · gancho 1)": "18153446167559724",
+  "reel-a-v4-g2 (A · gancho 2)": "18083218403416361",
+  "reel-a-v4-g3 (A · gancho 3)": "18290828089293046",
+  "reel-a-v4-g5 (A · gancho 5)": "17987722125129283"
+ },
+ "nota": "v3 se borró a mano (lo de arriba quedaba bajo la hora y los botones del móvil) y se subió v4 con zonas seguras. reel-a.mp4 (v2) y reel-a-v3-* NO se vuelven a publicar.",
+ "borrado_por_modesto": {
   "reel-a-v3-g1 (A · gancho 1)": "17868374916693191",
   "reel-a-v3-g2 (A · gancho 2)": "18123890738009164",
   "reel-a-v3-g3 (A · gancho 3)": "17958583437036517",
   "reel-a-v3-g5 (A · gancho 5)": "18383622250243180"
- },
- "nota": "reel-a.mp4 (v2) NO se publica: lo sustituyen los 4 reels v3 publicados a mano el 12/12."
+ }
 }
